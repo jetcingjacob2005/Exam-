@@ -1,0 +1,1 @@
+class EventLogger: pass

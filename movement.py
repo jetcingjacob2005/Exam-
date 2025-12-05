@@ -1,0 +1,1 @@
+def micro_movement(prev, curr): return 0.0
